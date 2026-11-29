@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.elytrafix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["InteractionManagerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
